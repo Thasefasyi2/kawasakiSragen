@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kawasaki Sragen - Solindo Motor | Dealer Resmi Motor Kawasaki</title>
+  <meta name="description" content="Dealer resmi Kawasaki Solindo Motor Sragen. Katalog motor Naked, Sport, Matic & Street. Promo DP 0%, simulasi kredit, garansi pabrik. Chat WhatsApp 0851-1167-9090." />
+  <meta name="keywords" content="Kawasaki Sragen, dealer Kawasaki, Solindo Motor, Ninja, Z900, Z650, W175, KLX, motor Kawasaki Sragen" />
+  <meta name="author" content="Kawasaki Solindo Motor Sragen" />
+  <meta name="theme-color" content="#00B04F" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="Kawasaki Sragen - Solindo Motor | Dealer Resmi" />
+  <meta property="og:description" content="Dealer resmi Kawasaki di Sragen. Katalog Naked/Sport/Matic, promo DP 0%, simulasi kredit, garansi pabrik." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['ui-sans-serif', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+  <!-- JSON-LD Structured Data for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoDealer",
+    "name": "Kawasaki Solindo Motor Sragen",
+    "description": "Dealer resmi motor Kawasaki di Sragen. Menyediakan motor Naked, Sport, Matic & Street bergaransi pabrik.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Sragen",
+      "addressRegion": "Jawa Tengah",
+      "addressCountry": "ID"
+    },
+    "telephone": "+6285111679090",
+    "openingHours": "Mo-Sa 08:00-17:00, Su 09:00-15:00",
+    "brand": "Kawasaki"
+  }
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    body { -webkit-font-smoothing: antialiased; }
+    /* Custom scrollbar */
+    ::-webkit-scrollbar { width: 10px; height: 10px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(0,176,79,0.3); border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(0,176,79,0.5); }
+    /* Scroll reveal */
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .reveal.revealed { opacity: 1; transform: translateY(0); }
+    /* Line clamp 2 */
+    .line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    /* Range slider styling */
+    input[type="range"] { accent-color: #00B04F; }
+    /* Animation: ping (for floating WA button) */
+    @keyframes ping {
+      75%, 100% { transform: scale(2); opacity: 0; }
+    }
+    .animate-ping { animation: ping 1.5s cubic-bezier(0, 0, 0.2, 1) infinite; }
+    /* Animation: spin */
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .animate-spin { animation: spin 1s linear infinite; }
+    /* Fade-in for testimonial transitions */
+    @keyframes fadeIn { from { opacity: 0; transform: translateX(8px); } to { opacity: 1; transform: translateX(0); } }
+    .testi-fade { animation: fadeIn 0.3s ease; }
+    /* xs breakpoint shim */
+    @media (min-width: 400px) { .xs\:inline { display: inline !important; } }
+  </style>
+</head>
+<body class="bg-white text-zinc-900 dark:bg-zinc-950 dark:text-zinc-100 font-sans">
+  <div id="root" class="flex min-h-screen flex-col">
+
+    <!-- ===== Floating Action Bar ===== -->
+    <div class="pointer-events-none fixed inset-x-0 top-0 z-50 flex justify-center px-3 pt-3 sm:px-4 sm:pt-4">
+      <div class="pointer-events-auto flex w-full max-w-3xl items-center justify-between gap-2 rounded-full border border-white/15 bg-zinc-950/80 p-1.5 pl-4 shadow-xl shadow-black/20 backdrop-blur-lg dark:border-white/10">
+        <a href="#beranda" class="flex shrink-0 items-center gap-2">
+          <div class="flex h-7 w-7 items-center justify-center rounded-md bg-[#00B04F]">
+            <span class="text-sm font-black tracking-tighter text-white">K</span>
+          </div>
+          <span class="hidden text-sm font-extrabold tracking-tight text-white xs:inline sm:inline">
+            KAWASAKI <span class="text-[#4ADE80]">SRAGEN</span>
+          </span>
+        </a>
+        <div class="flex items-center gap-1">
+          <a href="#katalog" class="hidden rounded-full px-3 py-1.5 text-xs font-semibold text-zinc-300 transition-colors hover:bg-white/10 hover:text-white sm:inline-flex">Motor</a>
+          <a href="#promo" class="hidden rounded-full px-3 py-1.5 text-xs font-semibold text-zinc-300 transition-colors hover:bg-white/10 hover:text-white sm:inline-flex">Promo</a>
+          <a href="#lokasi" class="hidden rounded-full px-3 py-1.5 text-xs font-semibold text-zinc-300 transition-colors hover:bg-white/10 hover:text-white sm:inline-flex">Lokasi</a>
+          <button id="theme-toggle" aria-label="Ganti tema" class="inline-flex h-9 w-9 items-center justify-center rounded-full text-zinc-300 transition-colors hover:bg-white/10 hover:text-white">
+            <i data-lucide="sun" class="h-4 w-4 hidden dark:block"></i>
+            <i data-lucide="moon" class="h-4 w-4 block dark:hidden"></i>
+          </button>
+          <a id="nav-wa" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full bg-[#00B04F] px-3 py-2 text-xs font-bold text-white shadow-sm transition-all hover:bg-[#009644] sm:px-4">
+            <i data-lucide="message-circle" class="h-4 w-4"></i>
+            <span class="hidden sm:inline">WhatsApp</span>
+            <span class="sm:hidden">Chat</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <main class="flex-1">
+
+      <!-- ===== HERO ===== -->
+      <section id="beranda" class="relative overflow-hidden bg-zinc-950 text-white">
+        <div class="pointer-events-none absolute inset-0">
+          <img id="hero-bg" alt="" aria-hidden="true" class="absolute inset-0 h-full w-full object-cover opacity-[0.18]" />
+          <div class="absolute inset-0 bg-gradient-to-r from-zinc-950 via-zinc-950/85 to-zinc-950/50"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/30 to-zinc-950/70"></div>
+          <div class="absolute -left-32 top-1/4 h-96 w-96 rounded-full bg-[#00B04F]/25 blur-3xl"></div>
+          <div class="absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-[#00B04F]/15 blur-3xl"></div>
+          <div class="absolute inset-0 opacity-[0.05]" style="background-image: linear-gradient(rgba(255,255,255,.6) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.6) 1px, transparent 1px); background-size: 48px 48px;"></div>
+          <div class="absolute right-0 top-0 h-full w-1/2 opacity-20">
+            <div class="absolute right-10 top-1/4 h-px w-64 rotate-[-25deg] bg-gradient-to-r from-transparent to-[#00B04F]"></div>
+            <div class="absolute right-20 top-1/3 h-px w-48 rotate-[-25deg] bg-gradient-to-r from-transparent to-[#00B04F]/60"></div>
+            <div class="absolute right-5 top-1/2 h-px w-72 rotate-[-25deg] bg-gradient-to-r from-transparent to-[#00B04F]/40"></div>
+          </div>
+        </div>
+
+        <div class="relative mx-auto max-w-4xl px-4 pb-12 pt-24 text-center sm:px-6 lg:px-8 lg:pb-16 lg:pt-28">
+          <div class="flex flex-col items-center gap-5">
+            <div class="flex flex-wrap items-center justify-center gap-2">
+              <span class="inline-flex w-fit items-center gap-1.5 rounded-full border border-[#00B04F]/40 bg-[#00B04F]/10 px-3 py-1 text-xs font-semibold text-[#4ADE80]">
+                <i data-lucide="sparkles" class="h-3.5 w-3.5"></i> Dealer Resmi #1 di Sragen
+              </span>
+              <span class="inline-flex w-fit items-center gap-1.5 rounded-full bg-red-500/15 px-3 py-1 text-xs font-bold text-red-300">
+                <i data-lucide="party-popper" class="h-3.5 w-3.5"></i> Promo DP 0% Bulan Ini
+              </span>
+            </div>
+
+            <h1 class="text-4xl font-black leading-[1.02] tracking-tight sm:text-5xl lg:text-[3.75rem]">
+              Bukan Sekedar Motor.<br />
+              Ini <span class="bg-gradient-to-r from-[#4ADE80] to-[#00B04F] bg-clip-text text-transparent">Kekuatan</span> yang Mengubah Cara Anda Berkendara.
+            </h1>
+
+            <p class="mx-auto max-w-2xl text-base leading-relaxed text-zinc-300 sm:text-lg">
+              Bayangkan rasanya membuka gas mesin 4-silinder Kawasaki yang mengaum — <span class="font-semibold text-white">adrenalin, prestise, dan performa</span> dalam satu garpu. Wujudkan impian itu hari ini bersama dealer resmi kami di Sragen.
+            </p>
+
+            <div class="flex flex-wrap items-center justify-center gap-3">
+              <a href="#katalog" class="group inline-flex items-center gap-2 rounded-full bg-[#00B04F] px-7 py-3.5 text-sm font-bold text-white shadow-lg shadow-[#00B04F]/30 transition-all hover:bg-[#009644] hover:shadow-xl hover:shadow-[#00B04F]/50">
+                <i data-lucide="bike" class="h-5 w-5"></i> Lihat 12 Motor Pilihan
+                <i data-lucide="arrow-right" class="h-4 w-4 transition-transform group-hover:translate-x-1"></i>
+              </a>
+              <a id="hero-wa" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/5 px-6 py-3.5 text-sm font-bold text-white backdrop-blur transition-all hover:bg-white/10">
+                <i data-lucide="message-circle" class="h-5 w-5 text-[#4ADE80]"></i> Konsultasi Gratis
+              </a>
+            </div>
+
+            <div class="mt-1 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs text-zinc-400">
+              <span class="inline-flex items-center gap-1.5"><i data-lucide="check-circle-2" class="h-3.5 w-3.5 text-[#4ADE80]"></i> Tanpa biaya konsultasi</span>
+              <span class="inline-flex items-center gap-1.5"><i data-lucide="check-circle-2" class="h-3.5 w-3.5 text-[#4ADE80]"></i> DP fleksibel</span>
+              <span class="inline-flex items-center gap-1.5"><i data-lucide="check-circle-2" class="h-3.5 w-3.5 text-[#4ADE80]"></i> Garansi pabrik</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trust bar -->
+        <div class="relative border-t border-white/10 bg-zinc-900/60">
+          <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div id="hero-trust" class="grid grid-cols-2 divide-x divide-white/10 lg:grid-cols-4"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== CATALOG ===== -->
+      <section id="katalog" class="bg-zinc-50 py-16 dark:bg-zinc-900/50 sm:py-20 lg:py-24">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="reveal mx-auto max-w-2xl text-center">
+            <span class="inline-flex items-center gap-2 rounded-full border border-[#00B04F]/30 bg-[#00B04F]/10 px-3 py-1 text-xs font-semibold text-[#00803c] dark:text-[#4ADE80]">
+              <i data-lucide="bike" class="h-3.5 w-3.5"></i> Katalog Motor
+            </span>
+            <h2 class="mt-4 text-3xl font-black tracking-tight sm:text-4xl">Pilih Motor Kawasaki <span class="text-[#00B04F]">Impian Anda</span></h2>
+            <p class="mt-3 text-base text-zinc-600 dark:text-zinc-400">Koleksi lengkap motor Kawasaki — Naked, Sport, hingga Matic & Street. Hover pada kartu untuk langsung konsultasi via WhatsApp.</p>
+          </div>
+
+          <div id="category-filter" class="mt-10 flex flex-wrap items-center justify-center gap-2 sm:gap-3"></div>
+
+          <div id="motor-grid" class="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"></div>
+
+          <div class="mt-12 flex flex-col items-center justify-center gap-3 text-center">
+            <p class="text-sm text-zinc-600 dark:text-zinc-400">Tidak menemukan motor yang Anda cari?</p>
+            <a id="catalog-cta" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full bg-[#00B04F] px-6 py-3 text-sm font-bold text-white shadow-lg shadow-[#00B04F]/30 transition-all hover:bg-[#009644]">
+              <i data-lucide="message-circle" class="h-4 w-4"></i> Tanya Unit Lainnya
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== MENGAPA KAWASAKI ===== -->
+      <section id="mengapa-kawasaki" class="relative overflow-hidden bg-zinc-950 py-16 text-white sm:py-20 lg:py-24">
+        <div class="pointer-events-none absolute inset-0">
+          <div class="absolute left-1/2 top-0 h-72 w-72 -translate-x-1/2 rounded-full bg-[#00B04F]/15 blur-3xl"></div>
+          <div class="absolute bottom-0 right-1/4 h-64 w-64 rounded-full bg-amber-500/10 blur-3xl"></div>
+          <div class="absolute inset-0 opacity-[0.04]" style="background-image: linear-gradient(rgba(255,255,255,.6) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.6) 1px, transparent 1px); background-size: 40px 40px;"></div>
+        </div>
+        <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="reveal mx-auto max-w-3xl text-center">
+            <span class="inline-flex items-center gap-2 rounded-full border border-[#00B04F]/40 bg-[#00B04F]/10 px-3 py-1 text-xs font-semibold text-[#4ADE80]">
+              <i data-lucide="trophy" class="h-3.5 w-3.5"></i> Mengapa Kawasaki
+            </span>
+            <h2 class="mt-4 text-3xl font-black tracking-tight sm:text-4xl lg:text-5xl">Mengapa Anda Harus Memilih <span class="bg-gradient-to-r from-[#4ADE80] to-[#00B04F] bg-clip-text text-transparent">Kawasaki</span>?</h2>
+            <p class="mt-4 text-base leading-relaxed text-zinc-300 sm:text-lg">Bukan karena merek. Bukan karena gengsi. Tapi karena <span class="font-semibold text-white">6 alasan nyata</span> yang membuat ribuan rider Indonesia memilih Kawasaki — dan tidak pernah menyesal.</p>
+          </div>
+
+          <div id="why-grid" class="mt-12 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3"></div>
+
+          <div class="reveal mt-12" data-delay="100">
+            <div class="relative overflow-hidden rounded-3xl border border-[#00B04F]/30 bg-gradient-to-r from-[#00B04F]/15 via-[#00B04F]/5 to-transparent p-8 sm:p-10">
+              <div class="relative flex flex-col items-center gap-6 text-center lg:flex-row lg:justify-between lg:text-left">
+                <div class="max-w-2xl">
+                  <h3 class="text-2xl font-black text-white sm:text-3xl">Sudah siap merasakan bedanya Kawasaki?</h3>
+                  <p class="mt-2 text-sm text-zinc-300 sm:text-base">Tim sales kami siap bantu pilih motor yang tepat sesuai kebutuhan & budget Anda. Konsultasi gratis, tanpa komitmen.</p>
+                </div>
+                <div class="flex shrink-0 flex-wrap items-center justify-center gap-3">
+                  <a id="why-cta-wa" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full bg-[#00B04F] px-6 py-3 text-sm font-bold text-white shadow-lg shadow-[#00B04F]/30 transition-all hover:bg-[#009644]">
+                    <i data-lucide="message-circle" class="h-5 w-5"></i> Konsultasi Sekarang
+                  </a>
+                  <a href="#katalog" class="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/5 px-6 py-3 text-sm font-bold text-white transition-all hover:bg-white/10">
+                    <i data-lucide="bike" class="h-5 w-5"></i> Lihat Motor
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== PROMO + CREDIT SIMULATOR ===== -->
+      <section id="promo" class="relative overflow-hidden bg-white py-16 dark:bg-zinc-950 sm:py-20 lg:py-24">
+        <div class="pointer-events-none absolute inset-0">
+          <div class="absolute right-0 top-0 h-72 w-72 rounded-full bg-[#00B04F]/5 blur-3xl"></div>
+        </div>
+        <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="reveal mx-auto max-w-2xl text-center">
+            <span class="inline-flex items-center gap-2 rounded-full border border-[#00B04F]/30 bg-[#00B04F]/10 px-3 py-1 text-xs font-semibold text-[#00803c] dark:text-[#4ADE80]">
+              <i data-lucide="gift" class="h-3.5 w-3.5"></i> Promo & Simulasi
+            </span>
+            <h2 class="mt-4 text-3xl font-black tracking-tight sm:text-4xl">Penawaran <span class="text-[#00B04F]">Spesial</span> Bulan Ini</h2>
+            <p class="mt-3 text-base text-zinc-600 dark:text-zinc-400">Promo menarik dan simulasi kredit untuk memudahkan Anda membawa pulang motor Kawasaki.</p>
+          </div>
+
+          <div id="promo-grid" class="mt-10 grid gap-5 md:grid-cols-3"></div>
+
+          <!-- Credit Simulator -->
+          <div class="reveal mt-14" data-delay="100">
+            <div class="mb-6 flex flex-col items-center text-center">
+              <span class="inline-flex items-center gap-2 rounded-full bg-[#00B04F]/10 px-3 py-1 text-xs font-semibold text-[#00803c] dark:text-[#4ADE80]">
+                <i data-lucide="calculator" class="h-3.5 w-3.5"></i> Simulasi Kredit
+              </span>
+              <h3 class="mt-3 text-2xl font-black tracking-tight sm:text-3xl">Hitung Cicilan <span class="text-[#00B04F]">Motor Kawasaki</span> Anda</h3>
+              <p class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">Geser slider untuk estimasi cicilan bulanan sesuai budget Anda.</p>
+            </div>
+
+            <div class="grid gap-6 rounded-3xl border border-zinc-200 bg-white p-6 shadow-xl shadow-zinc-200/50 dark:border-zinc-800 dark:bg-zinc-900 dark:shadow-black/30 sm:p-8 lg:grid-cols-2">
+              <!-- Inputs -->
+              <div class="space-y-6">
+                <div>
+                  <label class="flex items-center justify-between text-sm font-semibold text-zinc-700 dark:text-zinc-200">
+                    <span class="inline-flex items-center gap-2"><i data-lucide="wallet" class="h-4 w-4 text-[#00B04F]"></i> Harga Motor</span>
+                    <span class="font-mono text-[#00B04F]" id="sim-price-label">Rp 0</span>
+                  </label>
+                  <input id="sim-price" type="range" min="20000000" max="200000000" step="500000" value="95000000" class="mt-3 w-full" />
+                  <div class="mt-1 flex justify-between text-[10px] text-zinc-400"><span>20jt</span><span>200jt</span></div>
+                </div>
+                <div>
+                  <label class="flex items-center justify-between text-sm font-semibold text-zinc-700 dark:text-zinc-200">
+                    <span class="inline-flex items-center gap-2"><i data-lucide="percent" class="h-4 w-4 text-[#00B04F]"></i> Uang Muka (DP)</span>
+                    <span class="font-mono text-[#00B04F]" id="sim-dp-label">20% · Rp 0</span>
+                  </label>
+                  <input id="sim-dp" type="range" min="10" max="50" step="5" value="20" class="mt-3 w-full" />
+                  <div class="mt-1 flex justify-between text-[10px] text-zinc-400"><span>10%</span><span>50%</span></div>
+                </div>
+                <div>
+                  <label class="flex items-center justify-between text-sm font-semibold text-zinc-700 dark:text-zinc-200">
+                    <span class="inline-flex items-center gap-2"><i data-lucide="calendar" class="h-4 w-4 text-[#00B04F]"></i> Tenor / Jangka Waktu</span>
+                    <span class="font-mono text-[#00B04F]" id="sim-tenor-label">24 bulan</span>
+                  </label>
+                  <div id="sim-tenor-buttons" class="mt-3 grid grid-cols-5 gap-2"></div>
+                </div>
+                <div>
+                  <label class="flex items-center justify-between text-sm font-semibold text-zinc-700 dark:text-zinc-200">
+                    <span class="inline-flex items-center gap-2"><i data-lucide="trending-down" class="h-4 w-4 text-[#00B04F]"></i> Bunga / tahun</span>
+                    <span class="font-mono text-[#00B04F]" id="sim-rate-label">8%</span>
+                  </label>
+                  <input id="sim-rate" type="range" min="4" max="16" step="0.5" value="8" class="mt-3 w-full" />
+                  <div class="mt-1 flex justify-between text-[10px] text-zinc-400"><span>4%</span><span>16%</span></div>
+                </div>
+              </div>
+              <!-- Result -->
+              <div class="flex flex-col justify-between rounded-2xl bg-gradient-to-br from-[#00B04F] to-[#00803c] p-6 text-white shadow-lg">
+                <div>
+                  <div class="flex items-center gap-2 text-white/80">
+                    <i data-lucide="calculator" class="h-4 w-4"></i>
+                    <span class="text-xs font-semibold uppercase tracking-wider">Estimasi Cicilan</span>
+                  </div>
+                  <p class="mt-2 text-4xl font-black tracking-tight sm:text-5xl">
+                    <span id="sim-installments">Rp 0</span><span class="ml-1 text-base font-medium text-white/70">/bln</span>
+                  </p>
+                </div>
+                <div class="mt-6 space-y-3 border-t border-white/20 pt-5 text-sm">
+                  <div class="flex items-center justify-between"><span class="text-white/70">Harga Motor</span><span class="font-semibold" id="sim-r-price">Rp 0</span></div>
+                  <div class="flex items-center justify-between"><span class="text-white/70">Uang Muka (<span id="sim-r-dp-pct">20</span>%)</span><span class="font-semibold" id="sim-r-dp-amt">Rp 0</span></div>
+                  <div class="flex items-center justify-between"><span class="text-white/70">Pokok Pinjaman</span><span class="font-semibold" id="sim-r-principal">Rp 0</span></div>
+                  <div class="flex items-center justify-between"><span class="text-white/70">Total Bunga</span><span class="font-semibold" id="sim-r-interest">Rp 0</span></div>
+                  <div class="flex items-center justify-between border-t border-white/20 pt-3"><span class="font-semibold">Total Bayar</span><span class="font-bold" id="sim-r-total">Rp 0</span></div>
+                </div>
+                <p class="mt-5 text-[10px] leading-relaxed text-white/60">*Simulasi bersifat estimasi. Angka final menyesuaikan kebijakan leasing &amp; ketentuan kredit yang berlaku.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== PROCESS STEPS ===== -->
+      <section class="bg-zinc-50 py-16 dark:bg-zinc-900/50 sm:py-20">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="reveal mx-auto max-w-2xl text-center">
+            <span class="inline-flex items-center gap-2 rounded-full border border-[#00B04F]/30 bg-[#00B04F]/10 px-3 py-1 text-xs font-semibold text-[#00803c] dark:text-[#4ADE80]">
+              <i data-lucide="check-circle-2" class="h-3.5 w-3.5"></i> Cara Pembelian
+            </span>
+            <h2 class="mt-4 text-3xl font-black tracking-tight sm:text-4xl">4 Langkah <span class="text-[#00B04F]">Mudah</span> Punya Kawasaki</h2>
+          </div>
+          <div id="process-grid" class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4"></div>
+        </div>
+      </section>
+
+      <!-- ===== FEATURES ===== -->
+      <section id="keunggulan" class="bg-white py-16 dark:bg-zinc-950 sm:py-20 lg:py-24">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="reveal mx-auto max-w-2xl text-center">
+            <span class="inline-flex items-center gap-2 rounded-full border border-[#00B04F]/30 bg-[#00B04F]/10 px-3 py-1 text-xs font-semibold text-[#00803c] dark:text-[#4ADE80]">
+              <i data-lucide="star" class="h-3.5 w-3.5"></i> Mengapa Kami
+            </span>
+            <h2 class="mt-4 text-3xl font-black tracking-tight sm:text-4xl">Keunggulan Dealer <span class="text-[#00B04F]">Kawasaki Sragen</span></h2>
+            <p class="mt-3 text-base text-zinc-600 dark:text-zinc-400">Komitmen kami memberikan pelayanan terbaik untuk pengalaman berkendara Anda.</p>
+          </div>
+          <div id="features-grid" class="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4"></div>
+        </div>
+      </section>
+
+      <!-- ===== TESTIMONIALS ===== -->
+      <section class="relative overflow-hidden bg-zinc-50 py-16 dark:bg-zinc-900/50 sm:py-20 lg:py-24">
+        <div class="pointer-events-none absolute inset-0">
+          <div class="absolute left-0 top-1/3 h-72 w-72 rounded-full bg-[#00B04F]/5 blur-3xl"></div>
+        </div>
+        <div class="relative mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+          <div class="reveal mx-auto max-w-2xl text-center">
+            <span class="inline-flex items-center gap-2 rounded-full border border-[#00B04F]/30 bg-[#00B04F]/10 px-3 py-1 text-xs font-semibold text-[#00803c] dark:text-[#4ADE80]">
+              <i data-lucide="users" class="h-3.5 w-3.5"></i> Testimoni
+            </span>
+            <h2 class="mt-4 text-3xl font-black tracking-tight sm:text-4xl">Kata <span class="text-[#00B04F]">Pelanggan</span> Kami</h2>
+            <p class="mt-3 text-base text-zinc-600 dark:text-zinc-400">Kepuasan pelanggan adalah prioritas utama Kawasaki Solindo Motor Sragen.</p>
+          </div>
+
+          <div class="reveal mt-10" data-delay="100">
+            <div class="relative mx-auto max-w-3xl">
+              <i data-lucide="quote" class="absolute -left-2 -top-6 h-16 w-16 text-[#00B04F]/15"></i>
+              <div class="relative overflow-hidden rounded-3xl border border-zinc-200 bg-white p-8 shadow-lg dark:border-zinc-800 dark:bg-zinc-900 sm:p-10">
+                <div id="testi-content"></div>
+                <div class="mt-6 flex items-center justify-between border-t border-zinc-100 pt-5 dark:border-zinc-800">
+                  <div id="testi-dots" class="flex gap-1.5"></div>
+                  <div class="flex gap-2">
+                    <button id="testi-prev" aria-label="Sebelumnya" class="flex h-9 w-9 items-center justify-center rounded-full border border-zinc-200 text-zinc-600 transition-colors hover:border-[#00B04F] hover:text-[#00B04F] dark:border-zinc-700 dark:text-zinc-400">
+                      <i data-lucide="chevron-left" class="h-4 w-4"></i>
+                    </button>
+                    <button id="testi-next" aria-label="Berikutnya" class="flex h-9 w-9 items-center justify-center rounded-full border border-zinc-200 text-zinc-600 transition-colors hover:border-[#00B04F] hover:text-[#00B04F] dark:border-zinc-700 dark:text-zinc-400">
+                      <i data-lucide="chevron-right" class="h-4 w-4"></i>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== LOCATION ===== -->
+      <section id="lokasi" class="bg-white py-16 dark:bg-zinc-950 sm:py-20 lg:py-24">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="grid gap-10 lg:grid-cols-2 lg:items-center">
+            <div class="reveal">
+              <span class="inline-flex items-center gap-2 rounded-full border border-[#00B04F]/30 bg-[#00B04F]/10 px-3 py-1 text-xs font-semibold text-[#00803c] dark:text-[#4ADE80]">
+                <i data-lucide="map-pin" class="h-3.5 w-3.5"></i> Lokasi Dealer
+              </span>
+              <h2 class="mt-4 text-3xl font-black tracking-tight sm:text-4xl">Kunjungi <span class="text-[#00B04F]">Showroom Kami</span> di Sragen</h2>
+              <p class="mt-3 text-base text-zinc-600 dark:text-zinc-400">Datang langsung untuk melihat unit, uji coba duduk, dan konsultasi dengan tim sales profesional kami.</p>
+
+              <div class="mt-8 space-y-4">
+                <div class="flex items-start gap-3">
+                  <div class="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#00B04F]/10 text-[#00B04F]"><i data-lucide="map-pin" class="h-5 w-5"></i></div>
+                  <div><p class="text-sm font-bold">Alamat</p><p class="text-sm text-zinc-600 dark:text-zinc-400">Kawasaki Solindo Motor Sragen, Sragen, Jawa Tengah</p></div>
+                </div>
+                <div class="flex items-start gap-3">
+                  <div class="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#00B04F]/10 text-[#00B04F]"><i data-lucide="clock" class="h-5 w-5"></i></div>
+                  <div><p class="text-sm font-bold">Jam Operasional</p><p class="text-sm text-zinc-600 dark:text-zinc-400">Senin – Sabtu: 08.00 – 17.00 WIB</p><p class="text-sm text-zinc-600 dark:text-zinc-400">Minggu: 09.00 – 15.00 WIB</p></div>
+                </div>
+                <div class="flex items-start gap-3">
+                  <div class="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#00B04F]/10 text-[#00B04F]"><i data-lucide="phone" class="h-5 w-5"></i></div>
+                  <div><p class="text-sm font-bold">Kontak</p><a href="tel:085111679090" class="text-sm font-semibold text-[#00B04F] hover:underline dark:text-[#4ADE80]">0851-1167-9090</a></div>
+                </div>
+              </div>
+
+              <div class="mt-8 flex flex-wrap gap-3">
+                <a href="https://www.google.com/maps/dir/?api=1&destination=Kawasaki+Solindo+Motor+Sragen" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full bg-[#00B04F] px-5 py-2.5 text-sm font-bold text-white shadow-sm shadow-[#00B04F]/30 transition-all hover:bg-[#009644]">
+                  <i data-lucide="navigation" class="h-4 w-4"></i> Petunjuk Arah
+                </a>
+                <a id="loc-cta" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full border border-zinc-300 bg-white px-5 py-2.5 text-sm font-bold text-zinc-700 transition-all hover:border-[#00B04F]/50 hover:text-[#00B04F] dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-300 dark:hover:text-[#4ADE80]">
+                  <i data-lucide="message-circle" class="h-4 w-4"></i> Tanya Lokasi
+                </a>
+              </div>
+            </div>
+
+            <div class="reveal" data-delay="100">
+              <div class="relative overflow-hidden rounded-2xl border border-zinc-200 shadow-lg dark:border-zinc-800">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1978.1703523396445!2d111.022243356398!3d-7.427496738432611!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a03370cadf833%3A0xc20e047042172143!2sKawasaki%20Solindo%20Motor%20Sragen!5e0!3m2!1sid!2sid!4v1784014864023!5m2!1sid!2sid" width="100%" height="100%" style="border:0;min-height:420px" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Lokasi Kawasaki Solindo Motor Sragen" class="h-full w-full"></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== CONTACT + LEAD FORM ===== -->
+      <section id="kontak" class="relative overflow-hidden bg-zinc-950 py-16 text-white sm:py-20">
+        <div class="pointer-events-none absolute inset-0">
+          <div class="absolute left-1/2 top-0 h-72 w-72 -translate-x-1/2 rounded-full bg-[#00B04F]/20 blur-3xl"></div>
+        </div>
+        <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="reveal mx-auto max-w-2xl text-center">
+            <span class="inline-flex items-center gap-2 rounded-full border border-[#00B04F]/40 bg-[#00B04F]/10 px-3 py-1 text-xs font-semibold text-[#4ADE80]">
+              <i data-lucide="message-circle" class="h-3.5 w-3.5"></i> Hubungi Kami
+            </span>
+            <h2 class="mt-4 text-3xl font-black tracking-tight sm:text-4xl lg:text-5xl">Siap Membawa Pulang <span class="text-[#00B04F]">Kawasaki</span> Anda?</h2>
+            <p class="mx-auto mt-4 max-w-2xl text-base text-zinc-300">Isi form penawaran, atau chat langsung via WhatsApp. Tim sales kami siap membantu simulasi kredit dan info promo terbaru.</p>
+          </div>
+
+          <div class="mt-12 grid gap-8 lg:grid-cols-2 lg:items-start">
+            <div class="reveal">
+              <div class="space-y-4">
+                <a id="contact-wa" href="#" target="_blank" rel="noopener noreferrer" class="group flex items-center gap-4 rounded-2xl border border-white/10 bg-white/5 p-5 transition-all hover:border-[#00B04F]/50 hover:bg-white/10">
+                  <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-[#00B04F] text-white"><i data-lucide="message-circle" class="h-6 w-6"></i></div>
+                  <div class="flex-1"><p class="text-sm font-bold">Chat via WhatsApp</p><p class="text-sm text-zinc-400">Respon cepat oleh tim sales</p></div>
+                  <i data-lucide="chevron-right" class="h-5 w-5 text-zinc-500 transition-transform group-hover:translate-x-1"></i>
+                </a>
+                <a href="tel:085111679090" class="group flex items-center gap-4 rounded-2xl border border-white/10 bg-white/5 p-5 transition-all hover:border-[#00B04F]/50 hover:bg-white/10">
+                  <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-white/10 text-[#4ADE80]"><i data-lucide="phone" class="h-6 w-6"></i></div>
+                  <div class="flex-1"><p class="text-sm font-bold">Telepon Sekarang</p><p class="text-sm text-zinc-400">0851-1167-9090</p></div>
+                  <i data-lucide="chevron-right" class="h-5 w-5 text-zinc-500 transition-transform group-hover:translate-x-1"></i>
+                </a>
+                <a href="https://www.google.com/maps/dir/?api=1&destination=Kawasaki+Solindo+Motor+Sragen" target="_blank" rel="noopener noreferrer" class="group flex items-center gap-4 rounded-2xl border border-white/10 bg-white/5 p-5 transition-all hover:border-[#00B04F]/50 hover:bg-white/10">
+                  <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-white/10 text-[#4ADE80]"><i data-lucide="map-pin" class="h-6 w-6"></i></div>
+                  <div class="flex-1"><p class="text-sm font-bold">Kunjungi Showroom</p><p class="text-sm text-zinc-400">Sragen, Jawa Tengah</p></div>
+                  <i data-lucide="chevron-right" class="h-5 w-5 text-zinc-500 transition-transform group-hover:translate-x-1"></i>
+                </a>
+                <div class="rounded-2xl border border-dashed border-white/15 bg-white/[0.02] p-5">
+                  <p class="text-sm font-semibold text-white">Jam Operasional</p>
+                  <div class="mt-2 space-y-1 text-sm text-zinc-400">
+                    <div class="flex justify-between"><span>Senin – Sabtu</span><span class="text-zinc-300">08.00 – 17.00</span></div>
+                    <div class="flex justify-between"><span>Minggu</span><span class="text-zinc-300">09.00 – 15.00</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Lead Form (static: opens WhatsApp with pre-filled message) -->
+            <div class="reveal" data-delay="100">
+              <div class="rounded-3xl border border-zinc-200 bg-white p-6 shadow-xl shadow-zinc-200/50 dark:border-zinc-800 dark:bg-zinc-900 dark:shadow-black/30 sm:p-8">
+                <div class="mb-6">
+                  <h3 class="text-xl font-bold text-zinc-900 dark:text-white">Minta Penawaran</h3>
+                  <p class="mt-1 text-sm text-zinc-500 dark:text-zinc-400">Isi form di bawah, permintaan Anda akan diteruskan via WhatsApp ke tim sales kami.</p>
+                </div>
+                <form id="lead-form" class="space-y-4">
+                  <div>
+                    <label for="lead-name" class="mb-1.5 block text-sm font-semibold text-zinc-700 dark:text-zinc-200">Nama Lengkap</label>
+                    <div class="relative">
+                      <i data-lucide="user" class="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-zinc-400"></i>
+                      <input id="lead-name" type="text" required minlength="2" maxlength="80" placeholder="Contoh: Budi Santoso" class="w-full rounded-xl border border-zinc-300 bg-white py-2.5 pl-10 pr-3 text-sm text-zinc-900 outline-none transition-colors focus:border-[#00B04F] focus:ring-2 focus:ring-[#00B04F]/20 dark:border-zinc-700 dark:bg-zinc-800 dark:text-white" />
+                    </div>
+                  </div>
+                  <div>
+                    <label for="lead-phone" class="mb-1.5 block text-sm font-semibold text-zinc-700 dark:text-zinc-200">Nomor WhatsApp / HP</label>
+                    <div class="relative">
+                      <i data-lucide="phone" class="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-zinc-400"></i>
+                      <input id="lead-phone" type="tel" required minlength="8" maxlength="20" placeholder="08xx-xxxx-xxxx" inputmode="tel" class="w-full rounded-xl border border-zinc-300 bg-white py-2.5 pl-10 pr-3 text-sm text-zinc-900 outline-none transition-colors focus:border-[#00B04F] focus:ring-2 focus:ring-[#00B04F]/20 dark:border-zinc-700 dark:bg-zinc-800 dark:text-white" />
+                    </div>
+                  </div>
+                  <div>
+                    <label for="lead-motor" class="mb-1.5 block text-sm font-semibold text-zinc-700 dark:text-zinc-200">Motor Diminati</label>
+                    <div class="relative">
+                      <i data-lucide="bike" class="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-zinc-400"></i>
+                      <select id="lead-motor" class="w-full appearance-none rounded-xl border border-zinc-300 bg-white py-2.5 pl-10 pr-8 text-sm text-zinc-900 outline-none transition-colors focus:border-[#00B04F] focus:ring-2 focus:ring-[#00B04F]/20 dark:border-zinc-700 dark:bg-zinc-800 dark:text-white"></select>
+                      <svg class="pointer-events-none absolute right-3 top-1/2 h-4 w-4 -translate-y-1/2 text-zinc-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+                    </div>
+                  </div>
+                  <div>
+                    <label for="lead-message" class="mb-1.5 block text-sm font-semibold text-zinc-700 dark:text-zinc-200">Pesan <span class="font-normal text-zinc-400">(opsional)</span></label>
+                    <textarea id="lead-message" rows="3" maxlength="500" placeholder="Misal: mohon info promo & simulasi kredit..." class="w-full resize-none rounded-xl border border-zinc-300 bg-white px-3 py-2.5 text-sm text-zinc-900 outline-none transition-colors focus:border-[#00B04F] focus:ring-2 focus:ring-[#00B04F]/20 dark:border-zinc-700 dark:bg-zinc-800 dark:text-white"></textarea>
+                  </div>
+                  <button type="submit" id="lead-submit" class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#00B04F] px-6 py-3 text-sm font-bold text-white shadow-lg shadow-[#00B04F]/30 transition-all hover:bg-[#009644] disabled:cursor-not-allowed disabled:opacity-60">
+                    <i data-lucide="send" class="h-4 w-4"></i> Kirim via WhatsApp
+                  </button>
+                </form>
+                <div id="lead-feedback" class="mt-4 hidden items-start gap-2.5 rounded-xl border border-[#00B04F]/30 bg-[#00B04F]/10 p-3 text-sm text-[#00803c] dark:text-[#4ADE80]">
+                  <i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0"></i>
+                  <span>Mengarahkan Anda ke WhatsApp... Jika tidak otomatis terbuka, klik tombol di bawah.</span>
+                </div>
+                <p class="mt-4 text-center text-[11px] text-zinc-400">Data Anda aman & hanya digunakan untuk keperluan penjualan. Kami tidak membagikan ke pihak ketiga.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer class="mt-auto border-t border-zinc-800 bg-zinc-950 text-zinc-400">
+      <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+        <div class="grid gap-8 md:grid-cols-4">
+          <div class="md:col-span-2">
+            <div class="flex items-center gap-2.5">
+              <div class="flex h-9 w-9 items-center justify-center rounded-md bg-[#00B04F]"><span class="text-lg font-black tracking-tighter text-white">K</span></div>
+              <div class="flex flex-col leading-none">
+                <span class="text-base font-extrabold tracking-tight text-white">KAWASAKI <span class="text-[#00B04F]">SRAGEN</span></span>
+                <span class="text-[10px] font-medium uppercase tracking-[0.18em] text-zinc-500">Solindo Motor</span>
+              </div>
+            </div>
+            <p class="mt-4 max-w-md text-sm leading-relaxed text-zinc-400">Dealer resmi Kawasaki di Sragen. Menyediakan berbagai varian motor Naked, Sport, dan Matic/Street bergaransi pabrik dengan pelayanan terbaik.</p>
+            <div class="mt-5 flex items-center gap-3">
+              <a id="footer-wa" href="#" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="flex h-9 w-9 items-center justify-center rounded-lg bg-white/5 text-zinc-300 transition-colors hover:bg-[#00B04F] hover:text-white"><i data-lucide="message-circle" class="h-4 w-4"></i></a>
+              <a href="#" aria-label="Instagram" class="flex h-9 w-9 items-center justify-center rounded-lg bg-white/5 text-zinc-300 transition-colors hover:bg-[#00B04F] hover:text-white"><i data-lucide="instagram" class="h-4 w-4"></i></a>
+              <a href="#" aria-label="Facebook" class="flex h-9 w-9 items-center justify-center rounded-lg bg-white/5 text-zinc-300 transition-colors hover:bg-[#00B04F] hover:text-white"><i data-lucide="facebook" class="h-4 w-4"></i></a>
+              <a href="#" aria-label="Youtube" class="flex h-9 w-9 items-center justify-center rounded-lg bg-white/5 text-zinc-300 transition-colors hover:bg-[#00B04F] hover:text-white"><i data-lucide="youtube" class="h-4 w-4"></i></a>
+            </div>
+          </div>
+          <div>
+            <h3 class="text-sm font-bold text-white">Navigasi</h3>
+            <ul class="mt-4 space-y-2.5 text-sm">
+              <li><a href="#beranda" class="text-zinc-400 transition-colors hover:text-[#4ADE80]">Beranda</a></li>
+              <li><a href="#katalog" class="text-zinc-400 transition-colors hover:text-[#4ADE80]">Katalog Motor</a></li>
+              <li><a href="#mengapa-kawasaki" class="text-zinc-400 transition-colors hover:text-[#4ADE80]">Mengapa Kawasaki</a></li>
+              <li><a href="#promo" class="text-zinc-400 transition-colors hover:text-[#4ADE80]">Promo &amp; Simulasi</a></li>
+              <li><a href="#keunggulan" class="text-zinc-400 transition-colors hover:text-[#4ADE80]">Keunggulan Dealer</a></li>
+              <li><a href="#lokasi" class="text-zinc-400 transition-colors hover:text-[#4ADE80]">Lokasi</a></li>
+              <li><a href="#kontak" class="text-zinc-400 transition-colors hover:text-[#4ADE80]">Kontak</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-sm font-bold text-white">Kontak</h3>
+            <ul class="mt-4 space-y-3 text-sm">
+              <li class="flex items-start gap-2.5"><i data-lucide="phone" class="mt-0.5 h-4 w-4 shrink-0 text-[#4ADE80]"></i><a href="tel:085111679090" class="text-zinc-400 hover:text-[#4ADE80]">0851-1167-9090</a></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="mail" class="mt-0.5 h-4 w-4 shrink-0 text-[#4ADE80]"></i><span class="text-zinc-400">info@kawasakisragen.co.id</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="map-pin" class="mt-0.5 h-4 w-4 shrink-0 text-[#4ADE80]"></i><span class="text-zinc-400">Sragen, Jawa Tengah</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="mt-10 flex flex-col items-center justify-between gap-3 border-t border-zinc-800 pt-6 sm:flex-row">
+          <p class="text-xs text-zinc-500" id="footer-copy"></p>
+          <p class="text-xs text-zinc-500">Dibuat dengan <span class="text-[#00B04F]">●</span> untuk pecinta motor Kawasaki.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ===== Floating WhatsApp button ===== -->
+    <a id="float-wa" href="#" target="_blank" rel="noopener noreferrer" aria-label="Chat WhatsApp" class="fixed bottom-5 right-5 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-[#00B04F] text-white shadow-xl shadow-[#00B04F]/40 transition-transform hover:scale-110">
+      <i data-lucide="message-circle" class="h-7 w-7"></i>
+      <span class="absolute -right-1 -top-1 flex h-3 w-3">
+        <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#4ADE80] opacity-75"></span>
+        <span class="relative inline-flex h-3 w-3 rounded-full bg-[#4ADE80]"></span>
+      </span>
+    </a>
+  </div>
+
+  <script>
+    // ============== DATA ==============
+    const WHATSAPP_NUMBER = '6285111679090'
+    const PHONE_DISPLAY = '0851-1167-9090'
+    const buildWaLink = (message) => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`
+
+    const MOTORS = [
+      { id:1, name:'Z900', category:'Naked', image:'https://blogger.googleusercontent.com/img/a/AVvXsEg84-JQ6TRiGdImNmah_v2PNnKjJXlc2ueO23dwazr-W4ZEKJwsoUmGkTOkkTJ5hKYc_Rrwna1TQW3kwBxsSwoZJ0FE-OfJYKXJYO6rHpO1Osa29QZ7W8L1BsUMoIbBbhAtnrhzxLbuLZUNZ-4zRmvznzC8bkgrRzVqQ5p5Hu1a1Y2T8iV_r1EEjAAwCKA-', cc:'948 cc', power:'125 HP', price:185000000, tagline:'Sugomi Street Fighter', desc:'Naked bike premium dengan mesin 4 silinder segaris, torsi melimpah untuk dominasi jalan.', featured:true },
+      { id:3, name:'Z650', category:'Naked', image:'https://blogger.googleusercontent.com/img/a/AVvXsEhxjBd44n9RlyFWIkd4udhy-SsMQhFfzxfvOL-xbG5I3T2QiXW6N-y_vzDK_qsx1TS6639rx0nEw1Z4Uvz6OenIxLPUP-PtaluZRsQFv3lfKAn4ZB6IImc3y86Sg5CHt-zVf7m4k98EaqUHcWxB1ZUhjj0Qp3X03nLTZ97MNxf8B_ChnNYrGcasf3GkVNEL', cc:'649 cc', power:'68 HP', price:125000000, tagline:'Tangguh & Lincah', desc:'Mesin paralel twin yang responsif, ringan dan mudah dikendalikan untuk harian.' },
+      { id:5, name:'Z250', category:'Naked', image:'https://blogger.googleusercontent.com/img/a/AVvXsEi5f_7AnfPadzS9nnGHqVGU7aoP04zP9S0XfBy2l3PvthBk-Wp8OOUjEs0ZQ5JSlKXs6GLGEkGA6XDuRYoTtRPJq0kQWU7RjueSj5gAgzWNLG3sbv2WIWHGPflfvUwpKFyAc-VaYdzFIHZ3LemooESfZr9m_-HRTzkW9878_JtWaFyI0TU7jH2faO0JNGLo', cc:'249 cc', power:'37 HP', price:58000000, tagline:'Naked Entry Level', desc:'Naked bike kompak dengan tampilan agresif, irit dan lincah di perkotaan.' },
+      { id:7, name:'Z800', category:'Naked', image:'https://blogger.googleusercontent.com/img/a/AVvXsEjA0JQ499Lgxlw9LC1MSrnjBGo2OgWPaOryleqepM2JmY4efnUPUgQKuS075ZgCXH-kwBH3YyLvPZa2CCuWeILrj7SNWJ2j66y9qoZZlaIwzRfZPP07Yl7wOFGecj-8T3Z-xWBUl7wHH96dHdGESKTjGmRVoE0ixZCpmydjGHAWFk6MHxKpYybFkaWYnYBD', cc:'806 cc', power:'113 HP', price:155000000, tagline:'Agresif Performa Tinggi', desc:'Street fighter dengan tenaga besar dan desain berotot yang memukau.' },
+      { id:2, name:'Ninja ZX-25RR', category:'Sport', image:'https://blogger.googleusercontent.com/img/a/AVvXsEgUPRpzZmwfc7gK9uTVFWmy9UmO55FjbvEfWIDEhEvZDVb-VQMvuBV95iR4stle0NetvWX2mFv4Zp_9RALZx_PsQNIrZexdLAAwrd4qYdAcqjcB8SSKvBEqfEwJWjnvgPa1kHZSh7i0ol6zTov4_AfmSdQzZlvmGl-Bl5XDdM8gpjA_icU-HfGts2VPYzgt', cc:'249 cc', power:'51 HP', price:95000000, tagline:'4 Silinder 250cc Legendaris', desc:'Sport bike 4 silinder dengan suara khas, rev tinggi dan performa sirkuit sejati.', featured:true },
+      { id:4, name:'Ninja 400', category:'Sport', image:'https://blogger.googleusercontent.com/img/a/AVvXsEi11tjFTkeXJYCxLsJ6xKrL9TvsUxGvA65GK8kX2w20OSNo0VYbBJtFPv59oWT028wmJZIuR3llNnJ3-81lpp3_RRnbFytwvcKknPVygjGloMRs9QWpSrysnQe95e6IfU-NTxWiu8BkkbEadRi4zUBqlSIxRI0e-H-sJWtrSOT_invo55RHw8h5jsbHCiOM', cc:'399 cc', power:'45 HP', price:78000000, tagline:'Paralel Twin Tangguh', desc:'Sport bike ringan dengan mesin paralel twin, ideal untuk track dan harian.' },
+      { id:6, name:'Ninja 650', category:'Sport', image:'https://blogger.googleusercontent.com/img/a/AVvXsEj84S6xRXm2s0KBxMO1pR4T0SkWzE4Se9AuNaEpCa8YbnJhOyzN72UoVThUReCpdhXE3huGNB0QOwlik3BsiTARU6f2Do87HJDAt9qwRszYdmGQC694bsN9OfIIdgaxIArK5MLYo3UgcGVZwJfX2dq6yNOcKgvGSP2eQi6dw3WAJZpI4lVEQ3swN2CsPlnn', cc:'649 cc', power:'68 HP', price:132000000, tagline:'Mid-Size Serbaguna', desc:'Kombinasi nyaman dan sporty, fairing tajam untuk touring maupun harian.' },
+      { id:8, name:'Ninja ZX-10R', category:'Sport', image:'https://blogger.googleusercontent.com/img/a/AVvXsEgTRpJcjOfYtdcsrb-Cbjuj5FjLb8ccW6m4s_u_fLXjeo3UdLzJdjBwbSbTxJID1NCj80fxayopXsgTRJTP7UCenegZeiWNTmhS0q15QsUGTffCAFGBkTBu-q76KnlHjH9bIrVBCyz25wTd-Sp7JpkaZu2Q9kg9zY0mM-V7Nk7s57XHBYlwIaxvTHuF4j8q', cc:'998 cc', power:'200 HP', price:420000000, tagline:'Superbike Juara Liter Class', desc:'Superbike World Championship bred, aerodinamika prima dan tenaga ekstrem.' },
+      { id:9, name:'W175 Street', category:'Matic', image:'https://blogger.googleusercontent.com/img/a/AVvXsEhRqJ0Sgjm3NeYuXgC0wtCVBRetf7ubsXBv9QWS2XI7xq1Tlu-_DTwzEgpt1CjmlE2pgVXjyQUL1XRPjHUwoscUNqhqVWFoEmO1PDFBAaGfKY2Wl9FtqTdK4Ysm1xGpi8upqsms2rWNtLKDxCCmJnDHFEw9Gklo8mpRbOWvhAVFh5oowfSYj6jVO9xol0hw', cc:'177 cc', power:'13 HP', price:35000000, tagline:'Klasik Bergaya Retro', desc:'Street bike bergaya klasik dengan kenyamanan riding santai dan irit.' },
+      { id:10, name:'D-Tracker 150', category:'Matic', image:'https://blogger.googleusercontent.com/img/a/AVvXsEgB7VrkUURMntR-kJSsv5r58Gjc44pysKdc22kdL0OIxYbHaatS4xBY99foyZIe-rDNIkXj4mjaXX-BQ0T8ud0nT_fwd5lh9GMPQSbKmGOxV7BICJkjsUZEv7NWEvOFAoFFhzY2V_3QnEMLtpnZ0t3wga-ld9rt7DAz_Oj9IAVZiJtKNS2zn5azawZQJyKw', cc:'149 cc', power:'12 HP', price:38000000, tagline:'Dual Purpose Lincah', desc:'Motor multi medan, ringan untuk jelajah kota maupun jalan berbatu.' },
+      { id:11, name:'KLX 150', category:'Matic', image:'https://blogger.googleusercontent.com/img/a/AVvXsEhQyh5_8oosY9cYI83pUqN2D6YRhNmN50Z53AACOQmz9S-8ieUdidL_6UW12DUjDgHhDivR4MuAjI9BHdbZpf4OeOrkCXZ3-9kLpZlcVxD5w1IdjKRyUR28cZNwB0yyFSHBCh4pBguH4m6Gcwi45ELLKMRtdUk549Zx5YnVD5BMq_Ds_VI7JtWr4XHyRgOf', cc:'149 cc', power:'12 HP', price:40000000, tagline:'Trail Bike Andal', desc:'Off-road sejati dengan suspensi tinggi, tangguh menaklukkan segala medan.' },
+      { id:12, name:'J Sport', category:'Matic', image:'https://blogger.googleusercontent.com/img/a/AVvXsEgBYgYS1KdCQztPoJdt57wZJ9KVS_sJ_56WJtTJHulcmZR9ufcHelRYbDWbUOcPO1YV84oGujx-dR1v7wYn0H0l6WbxlnUAIRCNlqIAIWuLtjzGDoK-FF9emudgcakzPD05Ni31ei3iGYIQ4VY4hELuwhJZpSDRbcfjMZHRlSKZeIs2VISAqskjPs_PDBdy', cc:'125 cc', power:'9 HP', price:28000000, tagline:'Ringan & Hemat', desc:'Street bike kompak, irit dan ringan untuk mobilitas harian tanpa ribet.' },
+    ]
+
+    const CATEGORIES = [
+      { key:'Semua', label:'Semua Motor', desc:'Lihat seluruh lini motor Kawasaki' },
+      { key:'Naked', label:'Naked', desc:'Street fighter agresif tanpa fairing' },
+      { key:'Sport', label:'Sport', desc:'Fairing tajam performa sirkuit' },
+      { key:'Matic', label:'Matic & Street', desc:'Lincah, irit & nyaman harian' },
+    ]
+
+    const FEATURES = [
+      { icon:'shield-check', title:'Resmi & Bergaransi', desc:'Dealer resmi Kawasaki Solindo Motor Sragen. Semua unit bergaransi pabrik dan bersertifikat.' },
+      { icon:'badge-percent', title:'Harga Terbaik & Cicilan Ringan', desc:'Penawaran harga kompetitif dengan pilihan kredit/cicilan ringan dan DP fleksibel.' },
+      { icon:'wrench', title:'Service Center Lengkap', desc:'Bengkel resmi dengan teknisi tersertifikasi dan spare part asli Kawasaki.' },
+      { icon:'clock', title:'Pelayanan Cepat', desc:'Tim sales responsif siap membantu konsultasi dan proses pembelian tanpa ribet.' },
+    ]
+
+    const PROMOS = [
+      { badge:'Paling Dicari', title:'DP 0% untuk Semua Matic & Street', desc:'Bawa pulang W175, D-Tracker, KLX 150, atau J Sport tanpa uang muka. Cicilan mulai Rp 600rb/bulan.', color:'from-amber-500 to-orange-600', icon:'gift' },
+      { badge:'Sport Lovers', title:'Diskon OTR Ninja Series', desc:'Nikmati potongan harga langsung untuk Ninja ZX-25RR, Ninja 400 & Ninja 650. Gratis aksesoris.', color:'from-red-500 to-rose-600', icon:'zap' },
+      { badge:'Limited', title:'Bundle Service Gratis 2 Tahun', desc:'Setiap pembelian unit baru mendapat paket service berkala gratis selama 2 tahun pertama.', color:'from-[#00B04F] to-[#00803c]', icon:'wrench' },
+    ]
+
+    const TESTIMONIALS = [
+      { name:'Andi Pratama', role:'Pemilik Ninja ZX-25RR', avatar:'AP', rating:5, text:'Pelayanan ramah dan profesional! Tim sales menjelaskan detail unit dengan jelas. Proses kredit cepat, motor langsung dibawa pulang. Recommended dealer Kawasaki di Sragen.', color:'#00B04F' },
+      { name:'Rizky Maulana', role:'Pemilik Z900', avatar:'RM', rating:5, text:'Harga bersaing dan dapat bonus aksesoris. Bengkel servicenya rapi, teknisi paham betul produk Kawasaki. Sudah langganan service di sini 2 tahun.', color:'#0ea5e9' },
+      { name:'Bayu Setiawan', role:'Pemilik W175 Street', avatar:'BS', rating:5, text:'Beli W175 pakai DP 0% ternyata gampang banget. Admin bantu proses leasing sampai beres. Motor langsung siap pakai. Mantap Solindo Motor Sragen!', color:'#f59e0b' },
+      { name:'Dimas Aryo', role:'Pemilik Ninja 400', avatar:'DA', rating:5, text:'Showroomnya nyaman, unit lengkap. Bisa test duduk dan konsultasi santai tanpa dipaksa. Timnya honest soal harga. Pasti balik lagi kalau tambah unit.', color:'#ef4444' },
+    ]
+
+    const PROCESS_STEPS = [
+      { no:'01', title:'Pilih Motor', desc:'Telusuri katalog dan tentukan motor Kawasaki yang sesuai kebutuhan Anda.', icon:'bike' },
+      { no:'02', title:'Konsultasi & Simulasi', desc:'Chat WhatsApp atau isi form lead. Tim kami bantu simulasi kredit & promo.', icon:'calculator' },
+      { no:'03', title:'Proses Dokumen', desc:'Pengajuan leasing cepat, dokumen mudah, DP fleksibel sesuai kemampuan.', icon:'shield-check' },
+      { no:'04', title:'Bawa Pulang', desc:'Unit siap diantar. Bergaransi pabrik + after sales service dari bengkel resmi.', icon:'check-circle-2' },
+    ]
+
+    const WHY_KAWASAKI = [
+      { icon:'trophy', title:'Juara Sirkuit Dunia', desc:'Kawasaki Ninja ZX-10R dominasi World Superbike Championship berpuluhan tahun. Teknologi mesin sirkuit langsung diwariskan ke motor jalan raya yang Anda riding.', accent:'from-amber-500 to-orange-600', stat:'17x', statLabel:'Juara WSBK' },
+      { icon:'wind', title:'Mesin 4 Silinder Ikonik', desc:'Suara khas dan karakter mesin 4-silinder Kawasaki legendaris — halus di bawah, mengaum saat dibuka. Pengalaman berkendara yang tidak bisa ditiru motor lain di kelasnya.', accent:'from-[#00B04F] to-[#00803c]', stat:'4', statLabel:'Silinder Legendaris' },
+      { icon:'cog', title:'Engineering Premium', desc:'Setiap komponen dirancang presisi — dari telescopic fork, monoshock, hingga sistem pengereman canggih. Build quality Jepang yang teruji tahan dekade.', accent:'from-sky-500 to-blue-600', stat:'100%', statLabel:'Quality Control' },
+      { icon:'flame', title:'Performa Terdepan di Kelasnya', desc:'Dari Ninja ZX-25RR 4-silinder 250cc hingga Z900 125 HP — Kawasaki selalu memberikan rasio power-to-weight terbaik. Akselerasi dan top speed yang memuaskan.', accent:'from-red-500 to-rose-600', stat:'200 HP', statLabel:'Max Power ZX-10R' },
+      { icon:'shield-check', title:'Garansi & After-Sales Terjamin', desc:'Beli dari dealer resmi = garansi pabrik + service berkala oleh teknisi tersertifikasi + spare part asli. Tenang jangka panjang, nilai jual tinggi.', accent:'from-emerald-500 to-teal-600', stat:'2 Thn', statLabel:'Garansi Pabrik' },
+      { icon:'trending-up', title:'Nilai Jual Kembali Tinggi', desc:'Motor Kawasaki dikenal bandel dan diincar pasar bekas. Investasi motor yang depresiasinya lambat — menjual kembali tetap laku harga bagus.', accent:'from-violet-500 to-purple-600', stat:'#1', statLabel:'Resale Value' },
+    ]
+
+    const HERO_TRUST = [
+      { value:'5.000+', label:'Pemilik Bahagia', icon:'users' },
+      { value:'17x', label:'Juara WSBK', icon:'trophy' },
+      { value:'4.9★', label:'Rating Pelanggan', icon:'star' },
+      { value:'15+', label:'Tahun Dipercaya', icon:'award' },
+    ]
+
+    const formatIDR = (n) =>
+      new Intl.NumberFormat('id-ID', { style:'currency', currency:'IDR', maximumFractionDigits:0 }).format(Math.max(0, Math.round(n)))
+
+    // ============== HELPERS ==============
+    function el(html) { const t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstChild; }
+    function refreshIcons() { if (window.lucide) lucide.createIcons(); }
+
+    // ============== HERO BG ==============
+    document.getElementById('hero-bg').src = MOTORS[0].image
+
+    // ============== HERO TRUST ==============
+    const heroTrust = document.getElementById('hero-trust')
+    HERO_TRUST.forEach(t => {
+      heroTrust.appendChild(el(`
+        <div class="flex flex-col items-center gap-1 px-3 py-5 text-center sm:py-6">
+          <i data-lucide="${t.icon}" class="mb-1 h-4 w-4 text-[#4ADE80]"></i>
+          <p class="text-xl font-black text-white sm:text-2xl lg:text-3xl">${t.value}</p>
+          <p class="text-[11px] font-medium text-zinc-400 sm:text-xs">${t.label}</p>
+        </div>
+      `))
+    })
+
+    // ============== CATEGORY FILTER ==============
+    let activeCat = 'Semua'
+    const catFilter = document.getElementById('category-filter')
+    function renderCategories() {
+      catFilter.innerHTML = ''
+      CATEGORIES.forEach(cat => {
+        const isActive = activeCat === cat.key
+        const btn = el(`
+          <button data-cat="${cat.key}" class="group inline-flex flex-col items-start rounded-xl border px-4 py-2.5 text-left transition-all sm:px-5 ${isActive ? 'border-[#00B04F] bg-[#00B04F] text-white shadow-md shadow-[#00B04F]/25' : 'border-zinc-200 bg-white text-zinc-700 hover:border-[#00B04F]/50 hover:bg-zinc-50 dark:border-zinc-700 dark:bg-zinc-800 dark:text-zinc-300 dark:hover:bg-zinc-700'}">
+            <span class="text-sm font-bold">${cat.label}</span>
+            <span class="text-[11px] font-medium ${isActive ? 'text-white/80' : 'text-zinc-400'}">${cat.desc}</span>
+          </button>
+        `)
+        btn.addEventListener('click', () => { activeCat = cat.key; renderCategories(); renderMotors() })
+        catFilter.appendChild(btn)
+      })
+    }
+
+    // ============== MOTOR GRID ==============
+    const motorGrid = document.getElementById('motor-grid')
+    function renderMotors() {
+      const filtered = activeCat === 'Semua' ? MOTORS : MOTORS.filter(m => m.category === activeCat)
+      motorGrid.innerHTML = ''
+      filtered.forEach(motor => {
+        const waLink = buildWaLink(`Halo Kawasaki Sragen, saya tertarik dengan ${motor.name} (${motor.category}, ${motor.cc}). Mohon info harga, ketersediaan unit & simulasi kredit.`)
+        const catColor = motor.category === 'Sport' ? 'bg-red-600' : motor.category === 'Naked' ? 'bg-[#00B04F]' : 'bg-amber-500'
+        const featuredBadge = motor.featured ? `<span class="inline-flex items-center gap-1 rounded-md bg-zinc-900/80 px-2 py-0.5 text-[10px] font-bold text-amber-300 backdrop-blur"><i data-lucide="star" class="h-2.5 w-2.5 fill-amber-300"></i> Featured</span>` : ''
+        const card = el(`
+          <article class="group relative overflow-hidden rounded-2xl border border-zinc-200 bg-white shadow-sm transition-all hover:-translate-y-1 hover:border-[#00B04F]/40 hover:shadow-xl hover:shadow-[#00B04F]/10 dark:border-zinc-800 dark:bg-zinc-900">
+            <div class="relative aspect-[4/3] overflow-hidden bg-zinc-100 dark:bg-zinc-800">
+              <img src="${motor.image}" alt="Motor Kawasaki ${motor.name} - ${motor.category} ${motor.cc}" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" />
+              <div class="absolute inset-0 bg-gradient-to-t from-zinc-950/80 via-zinc-950/10 to-transparent opacity-60 transition-opacity group-hover:opacity-90"></div>
+              <div class="absolute left-3 top-3 flex items-center gap-1.5">
+                <span class="rounded-md px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white ${catColor}">${motor.category}</span>
+                ${featuredBadge}
+              </div>
+              <div class="absolute bottom-3 left-3 right-3"><p class="text-[11px] font-semibold uppercase tracking-wider text-[#4ADE80]">${motor.tagline}</p></div>
+              <div class="absolute inset-0 flex items-end justify-center bg-gradient-to-t from-[#00B04F]/95 via-[#00B04F]/40 to-transparent p-4 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+                <div class="flex w-full translate-y-3 flex-col items-center gap-2 transition-transform duration-300 group-hover:translate-y-0">
+                  <p class="text-center text-xs font-medium text-white/90">Tertarik dengan motor ini?</p>
+                  <a href="${waLink}" target="_blank" rel="noopener noreferrer" class="inline-flex w-full items-center justify-center gap-2 rounded-full bg-white px-4 py-2.5 text-sm font-bold text-[#00803c] shadow-lg transition-transform hover:scale-105">
+                    <i data-lucide="message-circle" class="h-4 w-4"></i> Tanya Harga via WhatsApp
+                    <i data-lucide="chevron-right" class="h-4 w-4"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="p-4">
+              <div class="flex items-start justify-between gap-2">
+                <h3 class="text-base font-bold leading-tight">${motor.name}</h3>
+                <span class="shrink-0 rounded-md bg-zinc-100 px-2 py-0.5 text-xs font-semibold text-zinc-600 dark:bg-zinc-800 dark:text-zinc-300">${motor.cc}</span>
+              </div>
+              <p class="mt-1 text-sm font-bold text-[#00B04F] dark:text-[#4ADE80]">${formatIDR(motor.price)}</p>
+              <p class="mt-1.5 line-clamp-2 text-xs leading-relaxed text-zinc-500 dark:text-zinc-400">${motor.desc}</p>
+              <div class="mt-3 flex items-center gap-4 border-t border-zinc-100 pt-3 text-xs text-zinc-500 dark:border-zinc-800 dark:text-zinc-400">
+                <span class="inline-flex items-center gap-1.5"><i data-lucide="gauge" class="h-3.5 w-3.5 text-[#00B04F]"></i>${motor.power}</span>
+                <span class="inline-flex items-center gap-1.5"><i data-lucide="fuel" class="h-3.5 w-3.5 text-[#00B04F]"></i>${motor.cc}</span>
+              </div>
+              <a href="${waLink}" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex w-full items-center justify-center gap-1.5 rounded-lg bg-[#00B04F]/10 px-3 py-2 text-xs font-bold text-[#00803c] transition-colors hover:bg-[#00B04F] hover:text-white dark:text-[#4ADE80] sm:hidden">
+                <i data-lucide="message-circle" class="h-3.5 w-3.5"></i> Tanya via WhatsApp
+              </a>
+            </div>
+          </article>
+        `)
+        motorGrid.appendChild(card)
+      })
+      refreshIcons()
+    }
+
+    // ============== WHY KAWASAKI ==============
+    const whyGrid = document.getElementById('why-grid')
+    WHY_KAWASAKI.forEach(item => {
+      whyGrid.appendChild(el(`
+        <div class="group relative h-full overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03] p-6 transition-all hover:-translate-y-1 hover:border-[#00B04F]/40 hover:bg-white/[0.06]">
+          <div class="mb-4 flex items-center justify-between">
+            <div class="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br ${item.accent} text-white shadow-lg"><i data-lucide="${item.icon}" class="h-6 w-6"></i></div>
+            <div class="text-right">
+              <p class="bg-gradient-to-r ${item.accent} bg-clip-text text-2xl font-black text-transparent">${item.stat}</p>
+              <p class="text-[10px] font-medium uppercase tracking-wider text-zinc-500">${item.statLabel}</p>
+            </div>
+          </div>
+          <h3 class="text-lg font-bold text-white">${item.title}</h3>
+          <p class="mt-2 text-sm leading-relaxed text-zinc-400">${item.desc}</p>
+          <div class="pointer-events-none absolute -right-10 -top-10 h-28 w-28 rounded-full bg-gradient-to-br ${item.accent} opacity-10 transition-transform duration-500 group-hover:scale-150"></div>
+        </div>
+      `))
+    })
+
+    // ============== PROMOS ==============
+    const promoGrid = document.getElementById('promo-grid')
+    PROMOS.forEach(promo => {
+      const waLink = buildWaLink(`Halo Kawasaki Sragen, saya tertarik dengan promo: ${promo.title}. Mohon info selengkapnya.`)
+      promoGrid.appendChild(el(`
+        <div class="group relative h-full overflow-hidden rounded-2xl border border-zinc-200 bg-white p-6 transition-all hover:-translate-y-1 hover:shadow-xl dark:border-zinc-800 dark:bg-zinc-900">
+          <div class="inline-flex items-center gap-2 rounded-full bg-gradient-to-r ${promo.color} px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-white"><i data-lucide="${promo.icon}" class="h-3.5 w-3.5"></i>${promo.badge}</div>
+          <h3 class="mt-4 text-lg font-bold leading-snug">${promo.title}</h3>
+          <p class="mt-2 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">${promo.desc}</p>
+          <a href="${waLink}" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-1 text-sm font-bold text-[#00B04F] transition-all hover:gap-2 dark:text-[#4ADE80]">Klaim Promo <i data-lucide="chevron-right" class="h-4 w-4"></i></a>
+          <div class="pointer-events-none absolute -right-10 -top-10 h-28 w-28 rounded-full bg-gradient-to-br ${promo.color} opacity-10 transition-transform group-hover:scale-150"></div>
+        </div>
+      `))
+    })
+
+    // ============== PROCESS STEPS ==============
+    const processGrid = document.getElementById('process-grid')
+    PROCESS_STEPS.forEach((step, i) => {
+      const chev = i < PROCESS_STEPS.length - 1 ? `<i data-lucide="chevron-right" class="absolute -right-3 top-1/2 hidden h-6 w-6 -translate-y-1/2 text-zinc-300 dark:text-zinc-700 lg:block"></i>` : ''
+      processGrid.appendChild(el(`
+        <div class="group relative h-full rounded-2xl border border-zinc-200 bg-white p-6 transition-all hover:-translate-y-1 hover:border-[#00B04F]/40 hover:shadow-lg dark:border-zinc-800 dark:bg-zinc-900">
+          <div class="flex items-center justify-between">
+            <span class="text-4xl font-black text-zinc-100 transition-colors group-hover:text-[#00B04F]/30 dark:text-zinc-800">${step.no}</span>
+            <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-[#00B04F]/10 text-[#00B04F] transition-colors group-hover:bg-[#00B04F] group-hover:text-white"><i data-lucide="${step.icon}" class="h-5 w-5"></i></div>
+          </div>
+          <h3 class="mt-4 text-base font-bold">${step.title}</h3>
+          <p class="mt-2 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">${step.desc}</p>
+          ${chev}
+        </div>
+      `))
+    })
+
+    // ============== FEATURES ==============
+    const featuresGrid = document.getElementById('features-grid')
+    FEATURES.forEach(f => {
+      featuresGrid.appendChild(el(`
+        <div class="group relative h-full overflow-hidden rounded-2xl border border-zinc-200 bg-white p-6 transition-all hover:-translate-y-1 hover:border-[#00B04F]/40 hover:shadow-lg hover:shadow-[#00B04F]/10 dark:border-zinc-800 dark:bg-zinc-900">
+          <div class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-[#00B04F]/10 text-[#00B04F] transition-colors group-hover:bg-[#00B04F] group-hover:text-white"><i data-lucide="${f.icon}" class="h-6 w-6"></i></div>
+          <h3 class="text-base font-bold">${f.title}</h3>
+          <p class="mt-2 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">${f.desc}</p>
+          <div class="pointer-events-none absolute -right-8 -top-8 h-24 w-24 rounded-full bg-[#00B04F]/5 transition-transform group-hover:scale-150"></div>
+        </div>
+      `))
+    })
+
+    // ============== TESTIMONIALS ==============
+    let activeTesti = 0
+    const testiContent = document.getElementById('testi-content')
+    const testiDots = document.getElementById('testi-dots')
+    function renderTesti() {
+      const t = TESTIMONIALS[activeTesti]
+      const stars = Array.from({length:t.rating}).map(() => `<i data-lucide="star" class="h-4 w-4 fill-amber-400 text-amber-400"></i>`).join('')
+      testiContent.innerHTML = `
+        <div class="testi-fade">
+          <div class="mb-3 flex items-center gap-1">${stars}</div>
+          <p class="text-base leading-relaxed text-zinc-700 dark:text-zinc-200 sm:text-lg">&ldquo;${t.text}&rdquo;</p>
+          <div class="mt-6 flex items-center gap-3">
+            <div class="flex h-12 w-12 items-center justify-center rounded-full text-sm font-bold text-white" style="background-color:${t.color}">${t.avatar}</div>
+            <div><p class="font-bold">${t.name}</p><p class="text-sm text-zinc-500 dark:text-zinc-400">${t.role}</p></div>
+          </div>
+        </div>
+      `
+      testiDots.innerHTML = ''
+      TESTIMONIALS.forEach((_, i) => {
+        const dot = el(`<button data-i="${i}" aria-label="Testimoni ${i+1}" class="h-2 rounded-full transition-all ${activeTesti === i ? 'w-6 bg-[#00B04F]' : 'w-2 bg-zinc-300 hover:bg-zinc-400 dark:bg-zinc-700'}"></button>`)
+        dot.addEventListener('click', () => { activeTesti = i; renderTesti() })
+        testiDots.appendChild(dot)
+      })
+      refreshIcons()
+    }
+    document.getElementById('testi-prev').addEventListener('click', () => { activeTesti = (activeTesti - 1 + TESTIMONIALS.length) % TESTIMONIALS.length; renderTesti() })
+    document.getElementById('testi-next').addEventListener('click', () => { activeTesti = (activeTesti + 1) % TESTIMONIALS.length; renderTesti() })
+    renderTesti()
+
+    // ============== CREDIT SIMULATOR ==============
+    const simPrice = document.getElementById('sim-price')
+    const simDp = document.getElementById('sim-dp')
+    const simRate = document.getElementById('sim-rate')
+    let simTenor = 24
+    const tenorButtons = document.getElementById('sim-tenor-buttons')
+
+    function renderTenorButtons() {
+      tenorButtons.innerHTML = ''
+      ;[12, 18, 24, 30, 36].forEach(t => {
+        const btn = el(`<button type="button" data-t="${t}" class="rounded-lg border px-2 py-2 text-xs font-bold transition-all ${simTenor === t ? 'border-[#00B04F] bg-[#00B04F] text-white' : 'border-zinc-200 bg-white text-zinc-600 hover:border-[#00B04F]/50 dark:border-zinc-700 dark:bg-zinc-800 dark:text-zinc-300'}">${t}</button>`)
+        btn.addEventListener('click', () => { simTenor = t; renderTenorButtons(); calcSim() })
+        tenorButtons.appendChild(btn)
+      })
+    }
+
+    function calcSim() {
+      const price = Number(simPrice.value)
+      const dpPercent = Number(simDp.value)
+      const rate = Number(simRate.value)
+      const dpAmount = (price * dpPercent) / 100
+      const principal = price - dpAmount
+      const monthlyRate = rate / 100 / 12
+      const installments = monthlyRate === 0
+        ? principal / simTenor
+        : (principal * monthlyRate * Math.pow(1 + monthlyRate, simTenor)) / (Math.pow(1 + monthlyRate, simTenor) - 1)
+      const totalPaid = dpAmount + installments * simTenor
+      const totalInterest = totalPaid - price
+
+      document.getElementById('sim-price-label').textContent = formatIDR(price)
+      document.getElementById('sim-dp-label').textContent = `${dpPercent}% · ${formatIDR(dpAmount)}`
+      document.getElementById('sim-tenor-label').textContent = `${simTenor} bulan`
+      document.getElementById('sim-rate-label').textContent = `${rate}%`
+      document.getElementById('sim-installments').textContent = formatIDR(installments)
+      document.getElementById('sim-r-price').textContent = formatIDR(price)
+      document.getElementById('sim-r-dp-pct').textContent = dpPercent
+      document.getElementById('sim-r-dp-amt').textContent = formatIDR(dpAmount)
+      document.getElementById('sim-r-principal').textContent = formatIDR(principal)
+      document.getElementById('sim-r-interest').textContent = formatIDR(totalInterest)
+      document.getElementById('sim-r-total').textContent = formatIDR(totalPaid)
+    }
+    simPrice.addEventListener('input', calcSim)
+    simDp.addEventListener('input', calcSim)
+    simRate.addEventListener('input', calcSim)
+    renderTenorButtons()
+    calcSim()
+
+    // ============== LEAD FORM (static → WhatsApp) ==============
+    const leadMotor = document.getElementById('lead-motor')
+    MOTORS.forEach(m => { leadMotor.appendChild(el(`<option value="${m.name}">${m.name}</option>`)) })
+    leadMotor.appendChild(el(`<option value="Lainnya / Belum tahu">Lainnya / Belum tahu</option>`))
+
+    document.getElementById('lead-form').addEventListener('submit', (e) => {
+      e.preventDefault()
+      const name = document.getElementById('lead-name').value.trim()
+      const phone = document.getElementById('lead-phone').value.trim()
+      const motor = document.getElementById('lead-motor').value
+      const message = document.getElementById('lead-message').value.trim()
+      if (!name || !phone) return
+      const text = `Halo Kawasaki Sragen, saya ${name} (HP: ${phone}).\nSaya tertarik dengan motor: ${motor}.${message ? `\n\nPesan: ${message}` : ''}\n\nMohon info harga, promo & simulasi kredit. Terima kasih.`
+      const waLink = buildWaLink(text)
+      const feedback = document.getElementById('lead-feedback')
+      feedback.classList.remove('hidden')
+      feedback.classList.add('flex')
+      // Open WhatsApp
+      window.open(waLink, '_blank', 'noopener')
+    })
+
+    // ============== GLOBAL WA LINKS ==============
+    document.getElementById('nav-wa').href = buildWaLink('Halo Kawasaki Sragen, saya ingin konsultasi tentang motor Kawasaki.')
+    document.getElementById('hero-wa').href = buildWaLink('Halo Kawasaki Sragen, saya ingin konsultasi & dapatkan promo terbaik hari ini.')
+    document.getElementById('catalog-cta').href = buildWaLink('Halo Kawasaki Sragen, saya mencari tipe motor Kawasaki tertentu. Mohon info ketersediaan unit.')
+    document.getElementById('why-cta-wa').href = buildWaLink('Halo Kawasaki Sragen, saya ingin tahu mengapa harus beli Kawasaki & rekomendasi motor untuk saya.')
+    document.getElementById('loc-cta').href = buildWaLink('Halo Kawasaki Sragen, saya ingin berkunjung ke showroom. Mohon info lokasi & jam buka.')
+    document.getElementById('contact-wa').href = buildWaLink('Halo Kawasaki Sragen, saya tertarik membeli motor Kawasaki. Mohon info harga, promo & simulasi kredit.')
+    document.getElementById('footer-wa').href = buildWaLink('Halo Kawasaki Sragen')
+    document.getElementById('float-wa').href = buildWaLink('Halo Kawasaki Sragen, saya ingin bertanya tentang motor Kawasaki.')
+
+    // ============== FOOTER YEAR ==============
+    document.getElementById('footer-copy').textContent = `© ${new Date().getFullYear()} Kawasaki Solindo Motor Sragen. Hak cipta dilindungi.`
+
+    // ============== THEME TOGGLE ==============
+    function applyTheme(theme) {
+      if (theme === 'dark') document.documentElement.classList.add('dark')
+      else document.documentElement.classList.remove('dark')
+    }
+    const savedTheme = localStorage.getItem('theme')
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches
+    applyTheme(savedTheme || (prefersDark ? 'dark' : 'light'))
+    document.getElementById('theme-toggle').addEventListener('click', () => {
+      const isDark = document.documentElement.classList.toggle('dark')
+      localStorage.setItem('theme', isDark ? 'dark' : 'light')
+      refreshIcons()
+    })
+
+    // ============== SCROLL REVEAL ==============
+    document.querySelectorAll('.reveal').forEach(node => {
+      const delay = node.dataset.delay ? Number(node.dataset.delay) : 0
+      node.style.transitionDelay = `${delay}ms`
+    })
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed')
+          io.unobserve(entry.target)
+        }
+      })
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' })
+    document.querySelectorAll('.reveal').forEach(node => io.observe(node))
+
+    // ============== INIT ==============
+    renderCategories()
+    renderMotors()
+    refreshIcons()
+  </script>
+</body>
+</html>
